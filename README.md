@@ -1,4 +1,4 @@
-#Analyst Arena — Equity Research and Investment Analysis
+# Analyst Arena — Equity Research and Investment Analysis
 An equity research initiative focused on analysing Infosys through fundamental analysis, financial statement evaluation, industry research and valuation.
 
 Infosys Ltd. — Equity Research Report
